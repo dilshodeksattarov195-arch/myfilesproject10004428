@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "usererocess",
+        "uuid": 16441164,
+        "checksum": "adla9g"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
